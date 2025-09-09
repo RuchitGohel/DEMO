@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_Test\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ADE79D6C-8DF3-4026-9F17-7CF4BF0BBADF}|Database_Test\\Database_Test.csproj|d:\\ruchit\\study\\sem_5\\asp.net\\database_test\\database_test\\test.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADE79D6C-8DF3-4026-9F17-7CF4BF0BBADF}|Database_Test\\Database_Test.csproj|solutionrelative:database_test\\test.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADE79D6C-8DF3-4026-9F17-7CF4BF0BBADF}|Database_Test\\Database_Test.csproj|D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_Test\\database_test\\view_table.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{ADE79D6C-8DF3-4026-9F17-7CF4BF0BBADF}|Database_Test\\Database_Test.csproj|solutionrelative:database_test\\view_table.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADE79D6C-8DF3-4026-9F17-7CF4BF0BBADF}|Database_Test\\Database_Test.csproj|D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_Test\\database_test\\test.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{ADE79D6C-8DF3-4026-9F17-7CF4BF0BBADF}|Database_Test\\Database_Test.csproj|solutionrelative:database_test\\test.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TEST.aspx",
+              "DocumentMoniker": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_Test\\Database_Test\\TEST.aspx",
+              "RelativeDocumentMoniker": "Database_Test\\TEST.aspx",
+              "ToolTip": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_Test\\Database_Test\\TEST.aspx",
+              "RelativeToolTip": "Database_Test\\TEST.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-19T11:17:49.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "View_Table.aspx",
+              "DocumentMoniker": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_Test\\Database_Test\\View_Table.aspx",
+              "RelativeDocumentMoniker": "Database_Test\\View_Table.aspx",
+              "ToolTip": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_Test\\Database_Test\\View_Table.aspx",
+              "RelativeToolTip": "Database_Test\\View_Table.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-19T11:15:35.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TEST.aspx.cs",
+              "DocumentMoniker": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_Test\\Database_Test\\TEST.aspx.cs",
+              "RelativeDocumentMoniker": "Database_Test\\TEST.aspx.cs",
+              "ToolTip": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_Test\\Database_Test\\TEST.aspx.cs",
+              "RelativeToolTip": "Database_Test\\TEST.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T11:13:14.044Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

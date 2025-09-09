@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_MasterPage\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A5350599-AFF3-452F-A36B-5EAA3AD68B06}|Database_MasterPage\\Database_MasterPage.csproj|d:\\ruchit\\study\\sem_5\\asp.net\\database_masterpage\\database_masterpage\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5350599-AFF3-452F-A36B-5EAA3AD68B06}|Database_MasterPage\\Database_MasterPage.csproj|solutionrelative:database_masterpage\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5350599-AFF3-452F-A36B-5EAA3AD68B06}|Database_MasterPage\\Database_MasterPage.csproj|d:\\ruchit\\study\\sem_5\\asp.net\\database_masterpage\\database_masterpage\\view_info.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5350599-AFF3-452F-A36B-5EAA3AD68B06}|Database_MasterPage\\Database_MasterPage.csproj|solutionrelative:database_masterpage\\view_info.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5350599-AFF3-452F-A36B-5EAA3AD68B06}|Database_MasterPage\\Database_MasterPage.csproj|d:\\ruchit\\study\\sem_5\\asp.net\\database_masterpage\\database_masterpage\\view_info.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A5350599-AFF3-452F-A36B-5EAA3AD68B06}|Database_MasterPage\\Database_MasterPage.csproj|solutionrelative:database_masterpage\\view_info.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5350599-AFF3-452F-A36B-5EAA3AD68B06}|Database_MasterPage\\Database_MasterPage.csproj|d:\\ruchit\\study\\sem_5\\asp.net\\database_masterpage\\database_masterpage\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A5350599-AFF3-452F-A36B-5EAA3AD68B06}|Database_MasterPage\\Database_MasterPage.csproj|solutionrelative:database_masterpage\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5350599-AFF3-452F-A36B-5EAA3AD68B06}|Database_MasterPage\\Database_MasterPage.csproj|d:\\ruchit\\study\\sem_5\\asp.net\\database_masterpage\\database_masterpage\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5350599-AFF3-452F-A36B-5EAA3AD68B06}|Database_MasterPage\\Database_MasterPage.csproj|solutionrelative:database_masterpage\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5350599-AFF3-452F-A36B-5EAA3AD68B06}|Database_MasterPage\\Database_MasterPage.csproj|d:\\ruchit\\study\\sem_5\\asp.net\\database_masterpage\\database_masterpage\\site.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5350599-AFF3-452F-A36B-5EAA3AD68B06}|Database_MasterPage\\Database_MasterPage.csproj|solutionrelative:database_masterpage\\site.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5350599-AFF3-452F-A36B-5EAA3AD68B06}|Database_MasterPage\\Database_MasterPage.csproj|d:\\ruchit\\study\\sem_5\\asp.net\\database_masterpage\\database_masterpage\\site1.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5350599-AFF3-452F-A36B-5EAA3AD68B06}|Database_MasterPage\\Database_MasterPage.csproj|solutionrelative:database_masterpage\\site1.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5350599-AFF3-452F-A36B-5EAA3AD68B06}|Database_MasterPage\\Database_MasterPage.csproj|d:\\ruchit\\study\\sem_5\\asp.net\\database_masterpage\\database_masterpage\\site1.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{A5350599-AFF3-452F-A36B-5EAA3AD68B06}|Database_MasterPage\\Database_MasterPage.csproj|solutionrelative:database_masterpage\\site1.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5350599-AFF3-452F-A36B-5EAA3AD68B06}|Database_MasterPage\\Database_MasterPage.csproj|d:\\ruchit\\study\\sem_5\\asp.net\\database_masterpage\\database_masterpage\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5350599-AFF3-452F-A36B-5EAA3AD68B06}|Database_MasterPage\\Database_MasterPage.csproj|solutionrelative:database_masterpage\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebForm1.aspx.cs",
+              "DocumentMoniker": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_MasterPage\\Database_MasterPage\\WebForm1.aspx.cs",
+              "RelativeDocumentMoniker": "Database_MasterPage\\WebForm1.aspx.cs",
+              "ToolTip": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_MasterPage\\Database_MasterPage\\WebForm1.aspx.cs",
+              "RelativeToolTip": "Database_MasterPage\\WebForm1.aspx.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T01:15:47.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "View_Info.aspx.cs",
+              "DocumentMoniker": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_MasterPage\\Database_MasterPage\\View_Info.aspx.cs",
+              "RelativeDocumentMoniker": "Database_MasterPage\\View_Info.aspx.cs",
+              "ToolTip": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_MasterPage\\Database_MasterPage\\View_Info.aspx.cs",
+              "RelativeToolTip": "Database_MasterPage\\View_Info.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T01:15:42.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WebForm1.aspx",
+              "DocumentMoniker": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_MasterPage\\Database_MasterPage\\WebForm1.aspx",
+              "RelativeDocumentMoniker": "Database_MasterPage\\WebForm1.aspx",
+              "ToolTip": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_MasterPage\\Database_MasterPage\\WebForm1.aspx",
+              "RelativeToolTip": "Database_MasterPage\\WebForm1.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-27T01:15:12.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_MasterPage\\Database_MasterPage\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "Database_MasterPage\\Default.aspx.cs",
+              "ToolTip": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_MasterPage\\Database_MasterPage\\Default.aspx.cs",
+              "RelativeToolTip": "Database_MasterPage\\Default.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T01:14:57.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Site.Master.designer.cs",
+              "DocumentMoniker": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_MasterPage\\Database_MasterPage\\Site.Master.designer.cs",
+              "RelativeDocumentMoniker": "Database_MasterPage\\Site.Master.designer.cs",
+              "ToolTip": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_MasterPage\\Database_MasterPage\\Site.Master.designer.cs",
+              "RelativeToolTip": "Database_MasterPage\\Site.Master.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T01:14:32.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Site1.Master.cs",
+              "DocumentMoniker": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_MasterPage\\Database_MasterPage\\Site1.Master.cs",
+              "RelativeDocumentMoniker": "Database_MasterPage\\Site1.Master.cs",
+              "ToolTip": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_MasterPage\\Database_MasterPage\\Site1.Master.cs",
+              "RelativeToolTip": "Database_MasterPage\\Site1.Master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T01:14:27.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "View_Info.aspx",
+              "DocumentMoniker": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_MasterPage\\Database_MasterPage\\View_Info.aspx",
+              "RelativeDocumentMoniker": "Database_MasterPage\\View_Info.aspx",
+              "ToolTip": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_MasterPage\\Database_MasterPage\\View_Info.aspx",
+              "RelativeToolTip": "Database_MasterPage\\View_Info.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-27T01:14:13.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Site1.Master",
+              "DocumentMoniker": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_MasterPage\\Database_MasterPage\\Site1.Master",
+              "RelativeDocumentMoniker": "Database_MasterPage\\Site1.Master",
+              "ToolTip": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_MasterPage\\Database_MasterPage\\Site1.Master",
+              "RelativeToolTip": "Database_MasterPage\\Site1.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-27T01:14:04.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_MasterPage\\Database_MasterPage\\Global.asax.cs",
+              "RelativeDocumentMoniker": "Database_MasterPage\\Global.asax.cs",
+              "ToolTip": "D:\\RUCHIT\\STUDY\\SEM_5\\ASP.NET\\Database_MasterPage\\Database_MasterPage\\Global.asax.cs",
+              "RelativeToolTip": "Database_MasterPage\\Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T01:13:03.022Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

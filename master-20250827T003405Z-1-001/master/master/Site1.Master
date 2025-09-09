@@ -1,0 +1,28 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="master.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <header id ="header">
+    <h1> Home </h1>
+</header>
+    <title>Master Page</title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    
+    
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                
+                
+            </asp:ContentPlaceHolder>
+        </div>
+        <footer id ="footer">
+         <h3> All Rights Reserved! </h3>
+    </footer>
+    
+</body>
+</html>
